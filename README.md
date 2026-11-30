@@ -1,4 +1,4 @@
-# Vantage Automotive: Business Operations Predictive Support System
+# Vantage Automotive Business Operations Predictive Support System
 
 **A Complete Predictive Support System that Helps Reduce Customer Churn, Stops Payment Fraud and Boosts Operational Value**
 
@@ -69,7 +69,7 @@ The data is synthetic and was built with **82 planted quality problems**. Churn 
 21. [Download Model, Scaler and Features](#21-download-model-scaler-and-features)
 22. [Key Findings and Insights](#22-key-findings-and-insights)
 23. [Recommendations](#23-recommendations)
-24. [Impact (Power BI)](#24-impact-power-bi)
+24. [Business Impact (Power BI)](#24-business-impact-power-bi)
 25. [Conclusion (Power BI)](#25-conclusion-power-bi)
 
 ---
@@ -5587,7 +5587,7 @@ Each recommendation in `recommendations.md` also lists its evidence, expected im
 
 ---
 
-## 24. Impact (Power BI)
+## 24. Business Impact (Power BI)
 
 Script: `python/21_impact.py`. The test data proves the models **rank** well. It cannot prove how customers or fraudsters **react**. So the impact is modelled in three scenarios, and every assumption is stated.
 
