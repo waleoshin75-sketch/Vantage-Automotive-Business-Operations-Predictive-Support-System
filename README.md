@@ -2,6 +2,8 @@
 
 **A Complete Predictive Support System that Helps Reduce Customer Churn, Stops Payment Fraud and Boosts Operational Value**
 
+[![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org/) [![scikit-learn](https://img.shields.io/badge/scikit--learn-1.6-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)](https://scikit-learn.org/) [![Streamlit App](https://img.shields.io/badge/Streamlit-App-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://vantage-automotive-business-operations-predictive-support-syst.streamlit.app/) ![Models](https://img.shields.io/badge/Models-5-2EA043?style=for-the-badge)
+
 **SQL | Python | Power BI | Streamlit** | Five predictive models for a fictional global carmaker
 
 **Author:** Adewale Oshinukan | Data Scientist | [GitHub](https://github.com/waleoshin75-sketch) | [Live App](https://vantage-automotive-business-operations-predictive-support-syst.streamlit.app/)
